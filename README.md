@@ -24,6 +24,8 @@ Welcome to my GitHub! I’m passionate about building intelligent systems and cr
 #### ⚙️ Backend  
 ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node-dot-js&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge)
+![flask]
+![FastAPI]
 
 
 #### 🧠 AI / ML  
